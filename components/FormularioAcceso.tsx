@@ -77,7 +77,7 @@ export function FormularioAcceso() {
         <button
           type="submit"
           disabled={enviando || !enLinea}
-          className="h-12 w-full rounded-xl bg-indigo-700 font-semibold text-white transition-colors hover:bg-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700 disabled:cursor-not-allowed disabled:opacity-60"
+          className="h-12 w-full rounded-xl bg-orange-700 font-semibold text-white transition-colors hover:hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 disabled:cursor-not-allowed disabled:opacity-60"
         >
           {!enLinea ? "Sin conexión" : enviando ? "Un momento…" : modo === "entrar" ? "Entrar" : "Crear mi cuenta"}
         </button>
@@ -154,7 +154,7 @@ function Campo({
         required
         minLength={minLength}
         autoComplete={autoComplete}
-        className="mt-1.5 block h-12 w-full rounded-xl border border-slate-300 bg-white px-3 text-base text-slate-900 focus-visible:outline-2 focus-visible:outline-indigo-600"
+        className="mt-1.5 block h-12 w-full rounded-xl border border-slate-300 bg-white px-3 text-base text-slate-900 focus-visible:outline-2 focus-visible:outline-sky-600"
       />
       {ayuda && <span className="mt-1 block text-xs font-normal text-slate-500">{ayuda}</span>}
     </label>

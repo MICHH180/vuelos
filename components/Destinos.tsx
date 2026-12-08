@@ -12,10 +12,10 @@ export function Destinos() {
 
         <ul className="mt-6 grid grid-cols-2 gap-4 md:grid-cols-5">
           {(Object.keys(CIUDADES) as Ciudad[]).map((ciudad) => (
-            <li key={ciudad} className="max-md:last:col-span-2">
+            <li key={ciudad}>
               <Link
                 href={{ pathname: "/", query: { destino: ciudad } }}
-                className={`group relative flex aspect-4/5 max-md:in-[li:last-child]:aspect-video flex-col justify-end overflow-hidden rounded-2xl bg-linear-to-br p-4 text-white transition-transform hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 ${TEMAS[ciudad].fondo}`}
+                className={`group relative flex aspect-4/5 flex-col justify-end overflow-hidden rounded-2xl bg-linear-to-br p-4 text-white transition-transform hover:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 ${TEMAS[ciudad].fondo}`}
               >
                 <span
                   aria-hidden

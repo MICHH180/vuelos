@@ -14,7 +14,7 @@ export default function PantallaError({ error, retry }: { error: unknown; retry:
       <button
         type="button"
         onClick={() => retry()}
-        className="mt-6 rounded-xl bg-indigo-700 px-6 py-3 font-semibold text-white hover:bg-indigo-800"
+        className="mt-6 rounded-xl bg-sky-700 px-6 py-3 font-semibold text-white hover:bg-sky-800"
       >
         Reintentar
       </button>

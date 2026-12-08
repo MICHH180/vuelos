@@ -1,16 +1,13 @@
 import { connection, type NextRequest } from "next/server";
-import { leerCiudad } from "@/lib/ciudades";
+import { leerFiltros } from "@/lib/filtros";
 import { buscarVuelos } from "@/lib/vuelos";
 
 export async function GET(request: NextRequest) {
   await connection();
-  const params = request.nextUrl.searchParams;
+  const filtros = leerFiltros(Object.fromEntries(request.nextUrl.searchParams));
 
   try {
-    const vuelos = await buscarVuelos(
-      leerCiudad(params.get("origen") ?? undefined),
-      leerCiudad(params.get("destino") ?? undefined),
-    );
+    const vuelos = await buscarVuelos(filtros);
     return Response.json(vuelos);
   } catch (error) {
     console.error("GET /api/vuelos", error);

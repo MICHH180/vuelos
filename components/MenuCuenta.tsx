@@ -19,6 +19,12 @@ export async function MenuCuenta() {
   return (
     <div className="flex items-center gap-2 text-sm">
       <span className="hidden font-medium text-slate-700 sm:inline">Hola, {sesion.user.name.split(" ")[0]}</span>
+      <Link
+        href="/mis-boletos"
+        className="rounded-full px-3 py-2 font-semibold text-slate-700 transition-colors hover:bg-white/70 focus-visible:outline-2 focus-visible:outline-sky-700"
+      >
+        Mis boletos
+      </Link>
       {esAdmin(sesion) && (
         <Link
           href="/admin"

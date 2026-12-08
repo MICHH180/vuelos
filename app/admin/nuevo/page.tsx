@@ -8,7 +8,7 @@ export const metadata = { title: "Nuevo vuelo | NubeAir" };
 export default function PaginaNuevoVuelo() {
   return (
     <main className="mx-auto w-full max-w-3xl flex-1 px-5 py-10">
-      <Link href="/admin" className="text-sm font-medium text-sky-800 hover:underline">
+      <Link href="/admin" className="inline-block py-2 text-sm font-medium text-sky-800 hover:underline">
         ← Volver al panel
       </Link>
       <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900">Crear vuelo nuevo</h1>

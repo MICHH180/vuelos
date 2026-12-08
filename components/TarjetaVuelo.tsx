@@ -73,7 +73,7 @@ export function TarjetaVuelo({ vuelo }: { vuelo: Vuelo }) {
         </div>
 
         {agotado ? (
-          <span className="rounded-xl bg-slate-100 px-6 py-3 text-center font-semibold text-slate-500">Agotado</span>
+          <span className="rounded-xl bg-slate-100 px-6 py-3 text-center font-semibold text-slate-600">Agotado</span>
         ) : (
           <Link
             href={`/comprar/${vuelo.id}`}

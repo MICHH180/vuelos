@@ -29,6 +29,15 @@ async function Contenido() {
       <p className="mt-2 text-slate-600">Desde aquí administras los vuelos de NubeAir.</p>
 
       <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+      <li>
+          <Link
+            href="/admin/vuelos"
+            className="block rounded-2xl bg-white p-6 ring-1 ring-slate-200 transition-shadow hover:shadow-lg focus-visible:outline-2 focus-visible:outline-sky-700"
+          >
+            <p className="text-lg font-bold text-slate-900">Gestionar vuelos</p>
+            <p className="mt-1 text-sm text-slate-600">Ve las ventas, cambia precio o lugares y cancela vuelos.</p>
+          </Link>
+        </li>
         <li>
 
           <Link
